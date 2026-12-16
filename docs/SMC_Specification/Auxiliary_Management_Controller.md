@@ -14,10 +14,7 @@ status: Released
 ## Open Web Foundation (OWF) CLA
 Contributions to this Specification are made under the terms and conditions set forth in Modified OWF-CLA-1.0.2 (As of June 1, 2023) (“Contribution License”) by:  
 
-- Google
 - HPE
-- Meta
-- Samsung
 
 Usage of this Specification is governed by the terms and conditions set forth in **Modified OWFa1.0.2 Final Specification Agreement (FSA) (As of June 1, 2023) (“Specification License”)**.  
 
@@ -43,6 +40,7 @@ NOTWITHSTANDING THE FOREGOING LICENSES, THIS SPECIFICATION IS PROVIDED BY OCP "A
 
 **Intel**  
 >john.leung@intel.com  
+>jeff.hilland@intel.com
 
 **Meta**  
 >patrickw3@fb.com
